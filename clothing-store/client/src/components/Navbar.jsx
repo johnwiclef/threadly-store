@@ -11,7 +11,7 @@ export default function Navbar() {
   return (
     <header className="nav">
       <div className="container nav-inner">
-        <Link to="/" className="logo">Thread<span>ly</span></Link>
+        <Link to="/" className="logo">JJ<span>HOUSE OF FASHION</span></Link>
         <nav className="links">
           <NavLink to="/shop">Shop</NavLink>
           <NavLink to="/shop?gender=Men">Men</NavLink>

@@ -38,9 +38,12 @@ export default function App() {
           <Route path="*" element={<div className="container empty">Page not found 🧵</div>} />
         </Routes>
       </main>
-      <footer className="footer">
+            <footer className="footer">
         <div className="container">
-          <strong>JJ_ House Of Fashion</strong> · Colourful fashion for everyone · Cash on delivery across India
+          <strong>JJ_HOUSE OF FASHION</strong> · Colourful fashion for everyone · Cash on delivery across India
+          <div style={{ marginTop: 8, fontSize: '.8rem', opacity: 0.8 }}>
+            © {new Date().getFullYear()} WICLEF TECH. All rights reserved.
+          </div>
         </div>
       </footer>
     </>

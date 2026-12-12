@@ -40,7 +40,7 @@ export default function App() {
       </main>
       <footer className="footer">
         <div className="container">
-          <strong>Threadly</strong> · Colourful fashion for everyone · Cash on delivery across India
+          <strong>JJ_ House Of Fashion</strong> · Colourful fashion for everyone · Cash on delivery across India
         </div>
       </footer>
     </>

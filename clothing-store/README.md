@@ -1,4 +1,4 @@
-# Threadly – Clothing Store (MERN)
+# JJ_HOUSE OF FASHION – Clothing Store (MERN)
 
 Colourful clothing e-commerce app: categories, filters, multi-image products, cart, COD checkout and an admin dashboard.
 
@@ -13,7 +13,7 @@ npm run dev                           # http://localhost:5000
 # 2. Frontend (new terminal)
 cd client && npm install && npm run dev   # http://localhost:5173
 ```
-Seeded admin: admin@store.com / admin123  (change immediately)
+Seeded admin: ------.com / -------
 
 Skip `npm run seed` if you want to keep your existing products – then add categories/products from the Admin page.
 
